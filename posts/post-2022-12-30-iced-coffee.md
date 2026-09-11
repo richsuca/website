@@ -1,7 +1,9 @@
+<!--
 title: Iced Coffee with Aeropress
 name: iced-coffee
 date: 2022-12-30 19:00:00
-text:
+-->
+
 I enjoyed drinking iced coffee this summer. It was my goto brew method (there were a few hot coffees when I was lazy or it was cool and rainy).
 
 While I have been home-brewing hot coffee for years with the Aeropress, I only tried iced coffee last year. The cold brew method requires a dedicated accessory, more effort, and a long (overnight) brew time, so I didn't try it. Then I watched James Hoffmann's video on [iced filter coffee][jhiced], tried it, and enjoyed the result. It follows the Aeropress philosophy of easy, quick, practical, and great-tasting coffee.

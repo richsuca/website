@@ -1,7 +1,9 @@
+<!--
 title: Remote everything
 name: citrix
 date: 2020-04-25 19:00:00
-text:
+-->
+
 It's been over a month since we went into COVID-19 lockdown. With the help of various apps and websites, we can work, study, learn, and attend mass. It has been fascinating to observe how different organizations find ways to keep things going remotely.
  
 The list of apps we are using[^remote4]

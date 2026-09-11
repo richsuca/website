@@ -1,7 +1,9 @@
+<!--
 title: Maggi
 name: maggi
 date: 2020-08-14 22:00:00
-text:
+-->
+
 Maggi Noodles is my comfort food. I have been eating it since the 80s.
 
 I eat it often on Saturday mornings and after working late nights. My kids eat it too, and they love it! Aiden (13) is already a pro at making it, and Adele (9) recently learnt to make it too[^nomasala]. We would forget to restock sometimes, and one of the kids will crave it, and I will hear their disappointment loud and clear. It is [hard to resist][2].

@@ -1,7 +1,9 @@
+<!--
 title: Sybase: Where clause in derived table
 name: sybase-where-clause-in-derived-table
 date: 2014-02-28 19:00:09
-text:
+-->
+
 <p>Sybase's processing of a where clause in a derived table confused me. Instead of applying it first, it seemed to move the where clause outside of the derived table. To recreate the behaviour, here is a table with two rows:</p>
 <pre><code>create table data(nums varchar(4))
 insert into data values('255')

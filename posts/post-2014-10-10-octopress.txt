@@ -1,7 +1,9 @@
+<!--
 title: Octopress
 name: octopress
 date: 2014-10-10 19:00:00
-text:
+-->
+
 <p>I have decided to migrate the blog from Wordpress to Octopress (hosted on <a href="http://github.com">GitHub</a>) . To get Octopress working, I followed the instructions on the <a href="http://octopress.org">Octopress website</a> and it worked. The default Classic theme is nice but two customizations were made: Favicon &amp; Date format (remove Time part).</p>
 <h3>Favicon</h3>
 <p>The default Favicon is nice but I prefer my own Gif image designed by <a href="http://robbyhsu.tumblr.com">Robert</a>.</p>

@@ -1,7 +1,9 @@
+<!--
 title: LG TV (Model 55LF6000)
 name: lg-tv-model-55lf6000
 date: 2016-04-15 18:28:03
-text:
+-->
+
 <p>The Samsung 50&quot; TV stopped working Thursday night. No TV on Friday meant the general mood at home was a mix of impatience (when are you getting the new TV?), boredom, anxiety (what is happening in Friday's episodes), and excitement (shopping for a new gadget and reading reviews). After eliminating the power cable as the problem for the dead TV, I decided it wasn't worth repairing and so began the search for a new TV.</p>
 <h3>Requirements</h3>
 <ol>

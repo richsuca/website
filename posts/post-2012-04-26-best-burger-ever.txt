@@ -1,5 +1,7 @@
+<!--
 title: Best burger ever
 name: best-burger-ever
 date: 2012-04-26 13:28:02
-text:
+-->
+
 <img src="https://dl.dropboxusercontent.com/u/219644/burger.jpg" alt="Burger" />

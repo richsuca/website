@@ -1,7 +1,9 @@
+<!--
 title: Minecraft
 name: minecraft
 date: 2017-08-17 19:00:00
-text:
+-->
+
 _Backstory: The wife offered Aiden one Monopoly house as payment for an essay about Minecraft. He wrote it by hand on [paper][1]. Below is the digital version._
 
 Aiden 08/18/17  

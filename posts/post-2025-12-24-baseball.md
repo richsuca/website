@@ -1,7 +1,9 @@
+<!--
 title: Baseball
 name: baseball
 date: 2025-12-24 23:44:00
-text:
+-->
+
 I started following baseball after Shohei Ohtani signed his mega-contract with the LA Dodgers. At first, I wanted to understand why he was such a big deal and what made a two-way player valuable. He wasn’t the best hitter or pitcher in baseball, but the fact that he could do both made him far greater than the sum of his parts.
 
 That was last year, during his first season with the Dodgers, when he only hit and didn’t pitch. Even that was enough to help the Dodgers reach the postseason and eventually win the World Series.

@@ -1,7 +1,9 @@
+<!--
 title: What happens after death?
 name: death
 date: 2024-01-15 12:00:00
-text:
+-->
+
 I have wondered.
 
 As I get news of the death of another person in my father's generation, it tells me nature is slowly turning over the page for their generation, which means that my generation is next.

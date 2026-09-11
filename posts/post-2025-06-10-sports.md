@@ -1,7 +1,9 @@
+<!--
 title: On Sports
 name: sports
 date: 2025-06-10 23:53:00
-text:
+-->
+
 Here are some thoughts on the few sports I watch and play.
 
 ### Chess

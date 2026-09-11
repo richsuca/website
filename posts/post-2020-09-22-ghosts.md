@@ -1,7 +1,9 @@
+<!--
 title: Ghosts
 name: ghosts
 date: 2020-09-22 21:00:00
-text:
+-->
+
 Until recently, I was pronouncing _salmon_ as _sal-mon_ instead of _samon_ (silent _l_). My son corrected me at lunch when we were eating baked salmon. How did I not know? No idea.
 
 I spent the first 29 years of my life in India. We didn't eat salmon or talk about it. While I did watch movies and listen to English songs, I don't remember hearing that word. But I have been in Canada for 15 years now, and salmon is something we eat, and it comes up in conversations too. Other than my kids, most people in my social and professional circles are from Asia. Perhaps, we are one big group of people ignorant of the correct pronunciation?

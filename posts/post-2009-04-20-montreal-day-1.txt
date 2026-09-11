@@ -1,7 +1,9 @@
+<!--
 title: April 2009 Montreal - Day 1
 name: montreal-day-1
 date: 2009-04-20 22:08:10
-text:
+-->
+
 <img src="http://lh3.ggpht.com/_j4-Ptxs4ZpE/Se0tphgD6pI/AAAAAAAACa8/_fnu98YwK38/StPaul-Montreal.jpg" alt="View from St Paul Hotel" />
 <p>This is my 4th visit to stylish city of Montreal, Quebec in less than a year. My liking for the city keeps increasing with every visit. The buildings, the people, the language, there is something in it that makes me want to spend more time here.</p>
 <p>What did I eat? Philly Cheese Steak medium sized pizza. The guy who took my order turned out to be from Bangldesh and, as has happened a lot, he is surprised to know that I am from India and can speak bengali!</p>

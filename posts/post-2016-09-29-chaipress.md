@@ -1,7 +1,9 @@
+<!--
 title: Chaipress
 name: chaipress
 date: 2016-09-29 19:00:00
-text:
+-->
+
 On a September 1st afternoon, I found an article about [Linux kernel GPL enforcement][1] on [Hacker News][2]. It referenced Torvald's [reply][3] on the thread. I read it and enjoyed the argument made and the style it was made in. It also got me curious about plain text formatting (`*bold*`, `_underscore_`,  `[footnotes]`, `> for quoting`). I suddenly had a desire to write like that and wondered if there was a blogging service that supported that. My website _was_ on WordPress and it could work using `<pre>` Html tag but plain text wasn't *the* only way to write.
 
 So I Googled for "plain text blog" and found <http://calepin.co/> and it was nice but not exactly what I was looking for. I noticed the words "Powered by Pelican" in the footer. That got me looking up [Pelican](http://docs.getpelican.com/) and I learnt it was a "static site generator written in Python". Interesting<sup>1</sup>. On the same Google results page, there was a blog post about [building a static blog with Pelican][4]. The post describes blogging options and makes an argument for static site generators. It also provides step-by-step instructions to get Pelican working, but the most useful paragraph for me was

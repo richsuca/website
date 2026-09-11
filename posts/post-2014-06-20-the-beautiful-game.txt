@@ -1,7 +1,9 @@
+<!--
 title: The Beautiful Game
 name: the-beautiful-game
 date: 2014-06-20 19:00:53
-text:
+-->
+
 <p>On the way to my son's soccer practise this morning, I heard about the ugly side of soccer (or football) on <a href="http://www.cbc.ca/thesundayedition/essays/2014/06/15/fifa-football-frenzy-unmasked/" title="FIFA Football Frenzy, Unmasked">cbc Radio One</a>. Stories about a referee stabbing an arguing player to death, then himself getting beheaded by outraged fans in a Brazilian town a year ago, 21 people killed in riots after a playoff loss in Democratic Republic of Congo last month, gunfights at a Buenos Aires stadium and 'plentiful and growing' corruption charges against FIFA.</p>
 <blockquote>
   It is ironic that such a boring athletic contest

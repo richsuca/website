@@ -1,7 +1,9 @@
+<!--
 title: Chapturkey
 name: chapturkey
 date: 2018-06-20 15:00:00
-text:
+-->
+
 My son has two dictionaries: Merriam-Webster's Pocket Dictionary, and The Kid Dictionary. The Kid Dictionary has made up words to describe the indescribable and it is hilarious!
 
 I don't remember him ever using the Merriam-Webster's Pocket Dictionary and I doubt it is still around.

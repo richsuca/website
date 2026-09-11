@@ -1,7 +1,9 @@
+<!--
 title: Canadians (from India)
 name: covid-shovid
 date: 2021-03-05 22:55:00
-text:
+-->
+
 When WHO made Covid-19 a pandemic, the world started taking it seriously with lockdowns, social distancing etc.
 
 Canada swiftly went into full lockdown mode while others took more time, and when they eventually did, people didn't cooperate.

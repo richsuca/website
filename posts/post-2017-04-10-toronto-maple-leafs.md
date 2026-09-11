@@ -1,7 +1,9 @@
+<!--
 title: Toronto Maple Leafs
 name: toronto-maple-leafs
 date: 2017-04-10 19:00:00
-text:
+-->
+
 Dear Toronto Maple Leafs,
 
 It has been an entertaining and fun season so far. Good luck with the [playoffs](https://youtu.be/8_Z0sQRbvnk). I will be cheering for you!

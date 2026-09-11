@@ -1,7 +1,9 @@
-title: Indecision 
+<!--
+title: Indecision
 name: indecision
 date: 2016-12-24 15:00:00
-text:
+-->
+
 Wanted Root Beer.
 
 I would have settled for a Diet Coke or anything cold and fizzy.

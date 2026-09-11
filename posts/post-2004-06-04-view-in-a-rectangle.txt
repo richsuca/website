@@ -1,7 +1,9 @@
+<!--
 title: View in a rectangle
 name: view-in-a-rectangle
 date: 2004-06-04 08:41:00
-text:
+-->
+
 I bought a digital camera (<a href="http://www.kodak.com/eknec/PageQuerier.jhtml?pq-path=1055&amp;pq-locale=en_US">Kodak Cx6200</a>)few days back and since then I have been clicking photos, have clicked about 40 of them already !! no only a few of them are mine, I have even clicked a few silly ones like the one I took of the digital taxi meter.
 <br />
 <br />Good thing is we can transfer all the photos to the PC and empty the memory out. Bad thing is it needs battery.

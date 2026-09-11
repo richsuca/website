@@ -1,7 +1,9 @@
+<!--
 title: Chernobyl
 name: chernobyl
 date: 2019-11-04 19:00:00
-text:
+-->
+
 The wife and I watched HBO’s TV series Chernobyl. At the end of the TV series, it showed real footage of the scientists, politicians, and the Chernobyl Nuclear Power Plant (whatever was left of it). It also tells the story of what happened after. Or does it?
 
 The epilogue of the TV series says the character of Ulana Khomyuk is fictional. That surprised me because the character played a major role as a scientist in containing the damage from the open reactor core, as a fact-finder that pieced together the cause of the disaster, and as a moral compass that convinced Legasov to tell the truth. Her character is meant to represent dozens of scientists that helped. As I was watching the TV series, I did wonder why they had only two scientists helping with the recovery. There must have been so many factors, theories, and simulations to work through. Where did all the Soviet scientists go?

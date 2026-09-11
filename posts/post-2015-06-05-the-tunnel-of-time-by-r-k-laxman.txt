@@ -1,7 +1,9 @@
+<!--
 title: The Tunnel of Time by R K Laxman
 name: the-tunnel-of-time-by-r-k-laxman
 date: 2015-06-05 19:00:00
-text:
+-->
+
 <p>I finished reading The Tunnel of Time (R K Laxman's autobiography). Being a slow reader, it took me months to complete but I enjoyed it. Here is a short description of the book and some excerpts.</p>
 <p>The book is deeply personal but also historical (India's Independence, Indira Gandhi imposed Emergency, Bangladesh etc.). You learn about R K Laxman's childhood, his family (including R K Narayan), friends and growing up in Mysore. There are stories about how he got started as a cartoonist, detailed descriptions of his travels, ideas about the human condition, his disciplined approach to creating cartoons, and of course his favourite subject (politicians) as observed by The Common Man. You get to know what he thought about his fellow cartoonists from around the world, real estate, winning various awards (including Ramon Magsaysay), and his family. He ends with his thoughts on his grand daughter.</p>
 <p>One remarkable fact is he worked at The Times of India, drawing cartoons for over 50 years sitting at the same table!</p>

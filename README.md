@@ -39,16 +39,20 @@ python3 -m http.server 8000 --bind 0.0.0.0
 
 ### Post Format
 
-Posts are text files with metadata:
+Posts are text files with metadata **hidden in an HTML comment** so it does not render in HTML or Markdown previews (but is still used by `process-posts.py`):
 
-```
+```html
+<!--
 title: Post Title
 name: post-slug
 date: YYYY-MM-DD HH:MM:SS
-text:
-Content here...
+-->
+
+Content here... (HTML for .txt, Markdown for .md)
 ```
 
-Markdown files (.md) are supported and converted to HTML.
+* Works for both `.txt` (HTML) and `.md` (Markdown) posts — `<!-- -->` is valid and invisible in both.
+* Markdown files (`.md`) are converted to HTML via Python-Markdown.
+* Legacy format (`title:/name:/date:/text:`) and YAML front matter (`--- ... ---`) are still supported for backwards compatibility.
 
 Nothing interesting to see here.

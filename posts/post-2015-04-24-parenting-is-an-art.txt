@@ -1,7 +1,9 @@
+<!--
 title: Parenting is an art
 name: parenting-is-an-art
 date: 2015-04-24 19:00:00
-text:
+-->
+
 <p>Two stories from the past weekend:</p>
 <h3>Saturday</h3>
 <p>Aiden goes to catechism class on Saturday mornings. He doesn't like catechism classes but he knows he will have to attend and learn just like all the other things he has to by our choice. He complained of headache and nausea when I tried to wake him. He didn't want to get up. It does take effort and few calls to wake him up normally but him complaining of headache or nausea is unusual so I gave him the benefit of the doubt and let him stay in bed longer and skip the catechism class.</p>

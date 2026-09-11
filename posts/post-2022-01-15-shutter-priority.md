@@ -1,7 +1,9 @@
+<!--
 title: Camera: Shutter Priority
 name: shutter-priority
 date: 2022-01-15 19:00:00
-text:
+-->
+
 Six years ago, I made a fundamental mistake and got [80 underexposed][1] or blurry photos for my friendly neighbour Arun's birthday party. Last November, I was at the same house, with similar lighting conditions, and the same camera (his Canon DSLR), but this time for his wife Mangala's birthday party.
 
 I did a better job this time. Very few photos were underexposed. I am writing these down if I ever get to do it again.

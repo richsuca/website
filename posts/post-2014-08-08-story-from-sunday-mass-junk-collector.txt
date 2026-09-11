@@ -1,7 +1,9 @@
+<!--
 title: Story from Sunday mass: Junk collector
 name: story-from-sunday-mass-junk-collector
 date: 2014-08-08 19:00:00
-text:
+-->
+
 <p>There are two things I like about Sunday mass: The music and stories (homily/sermon). Here is one Father Galea told last Sunday. I don't remember the exact words so this is an adapted version.</p>
 <p>A man asks a boy &quot;what do you want to be when you grow up?&quot;. He answers &quot;a junk collector&quot;. Surprised at the answer, then disappointed but not curious at all, the man gets ready to give unsolicited advice about life choices. He is about to tell the boy why he should be anything <em>but</em> a junk collector when the boy asks &quot;so what have you done?&quot;. The man is quiet, thinks and then realises everything he has collected is <em>junk</em>.</p>
 <p>Father gave an example of J. Robert Oppenheimer, considered the &quot;father of the atomic bomb&quot;, a bright scientist who spent years leading a team developing weapons of mass destruction. When the first atomic bomb was detonated in 1945, his thoughts were &quot;Now I am become Death, the destroyer of worlds.&quot;. He would later oppose the use of nuclear weapons. Perhaps, all he considered valuable wasn't so?</p>

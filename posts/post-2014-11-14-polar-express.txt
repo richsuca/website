@@ -1,7 +1,9 @@
+<!--
 title: The Polar Express
 name: polar-express
 date: 2014-11-14 23:18:20
-text:
+-->
+
 <p>The Polar Express is a story is about a boy who goes to the North Pole in a magical train. He gets a silver bell from Santa Claus but loses it on his way back. Miraculously, the next morning, it appears again in a box under his Christmas tree. The story ends with the quoted text below:</p>
 <blockquote>
   I shook the bell. It made the most beautiful sound my sister and I had ever heard.

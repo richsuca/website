@@ -1,7 +1,9 @@
+<!--
 title: How to Disney
 name: how-to-disney
 date: 2017-11-10 15:00:00
-text:
+-->
+
 If you are staying at a Disney Resort hotel and you bought day passes (1 park per day) for all four parks, then the first thing to decide is which park on which day.
 
 Three things to consider:

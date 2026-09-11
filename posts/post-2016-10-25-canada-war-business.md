@@ -1,7 +1,9 @@
+<!--
 title: Canada is in the war business
 name: canada-war-business
 date: 2016-10-25 19:00:00
-text:
+-->
+
 > Let's not kid ourselves, Canada is in the war business  
 > Why the Canadian government hasn't criticized Saudi Arabia for its brutal attacks in Yemen [?]  
 

@@ -1,7 +1,9 @@
+<!--
 title: Standing Ears
 name: ears
 date: 2025-05-20 20:53:00
-text:
+-->
+
 I joined a small group of people from India and Canada for a 12-day trip to China in April. The group included my wife and my brother Raymond. The Chinese tour agent who booked our trip, Jenny, also accompanied us throughout the journey.
 
 Raymond has already written [his thoughts][ray_china] about the trip. I have an outline and a list of little notes, but I’m still procrastinating on putting them all together.

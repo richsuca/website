@@ -1,7 +1,9 @@
+<!--
 title: train back home
 name: train-back-home
 date: 2004-11-06 04:45:00
-text:
+-->
+
 Just a few hours more and I'll be on my way back home, back to Kolkata. Last time I left, I had no idea I would come back to this beautiful city, yet when I arrived I had no idea I would be leaving it so soon, indeed it has be short but with lots of memories. My heart is a little heavy right now. Don't know where the train of life will take me.
 <br />
 <br />I maybe returning soon, or maybe not for a long long time. Either way, it will not be the same.

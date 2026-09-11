@@ -1,7 +1,9 @@
+<!--
 title: - (hyphen) and – (dash) are not the same
 name: hyphen-and-dash-are-not-the-same
 date: 2014-02-21 19:00:07
-text:
+-->
+
 <p>Linux <code>find</code> command ignores* –name (dash name) option and runs finding all files instead of exiting with an unknown parameter error.</p>
 <p>Wrong command (with dash name option):
 <code>find –name '*.dat' -exec rm {} \;</code></p>

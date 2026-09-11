@@ -1,7 +1,9 @@
+<!--
 title: Libraries
 name: libraries
 date: 2026-01-18 22:40:00
-text:
+-->
+
 Driving my kids and wife to various places (activities, shopping, meetings, volunteering) and then waiting nearby is a very common thing for me. My favourite way to wait is at a nearby library. I’ve been to many libraries around Toronto, Markham, and most recently Vaughan (where I’m writing this from).
 
 The one I’m at now is the [Civic Centre Resource Library][vaughan_lib], next to Vaughan City Hall. It’s one of the nicest libraries I’ve been to in terms of size and design. They have a coffee machine where I get a cappuccino every time before sitting down to read a book (currently _The Everything Store: Jeff Bezos and the Age of Amazon_ by Brad Stone) and [play chess][lichess].

@@ -1,7 +1,9 @@
+<!--
 title: 4 things that could make you a super worker
 name: super-worker
 date: 2005-11-16 23:32:49
-text:
+-->
+
 If you like your job, stick with it. the next job that you think you will like more, probably will suck and you'll end up regretting and working hard every sec, every hour, every day without really being productive.</p>
 <p>My job currently involves sending out mortgage docs. Sometimes there are a lot of docs to send out, sometimes there are very few and you have free time. But most of the days I get just about enough work to keep me busy for the whole day. When I get a lot of docs to send, I typically start applying optimisations to the way I work. Ok, I am not about to discuss the patented techniques I use but suffice it to say that batching things, doing top priority things first, putting my eggs in many baskets and looking ahead do help me finish things on time.</p>
 <p>Lets talk about each of them in more detail:-

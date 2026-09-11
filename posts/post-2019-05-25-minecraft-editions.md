@@ -1,7 +1,9 @@
+<!--
 title: Minecraft Editions
 name: minecraft-editions
 date: 2019-05-25 19:00:00
-text:
+-->
+
 To celebrate the new [Minecraft Earth][2] and [10 years of Minecraft][3], I wanted to go down memory lane and revisit all the Minecraft items that I bought, downloaded and installed over the years for my son Aiden<sup>*</sup>.
 
 First came the Minecraft "Pocket Edition" iPad app (2014), then he got an Xbox 360 gaming console (2015) so I had to buy a Minecraft "Xbox 360" game DVD. 

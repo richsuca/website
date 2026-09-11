@@ -1,7 +1,9 @@
+<!--
 title: Perfect Days
 name: perfect-days
 date: 2024-10-06 23:23:00
-text:
+-->
+
 In the movie [Perfect Days][perfectdays], the main character Hirayama is on a bridge with his niece Niko somewhere in Tokyo. Niko asks something to which Hirayama says "Next time". Niko asks "And when's that exactly?".
 
 Hirayama replies: Next time is next time. Now is now.

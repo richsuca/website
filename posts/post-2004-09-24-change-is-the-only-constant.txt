@@ -1,7 +1,9 @@
+<!--
 title: Change is the only constant
 name: change-is-the-only-constant
 date: 2004-09-24 08:57:00
-text:
+-->
+
 How true.
 <br />
 <br />My wife left for Kolkata about an hour back, we had a great time this past two weeks. We went to Trivandrum, Kanyakumari, around Kochi/Cochin and visited a colleague's house in Vypeen island near Kochi, a lot of traveling and fun. From a personal perspective, we also spent a lot of time together. It was just a few months back that I left Kolkata, then we started planning her visit here and the next thing I know is she is here.

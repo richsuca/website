@@ -1,7 +1,9 @@
+<!--
 title: Mayor of Toronto
 name: mayor-of-toronto-2
 date: 2014-01-07 19:00:21
-text:
+-->
+
 <p>It is unfortunate that Rob Ford could be relected Mayor of Toronto in the Oct'14 elections.</p>
 <h3>Why is it unfortunate?</h3>
 <p>Would I trust him with decisions for the City of Toronto when he has demonstrated publicly his inability to filter out nonsense and lies?</p>

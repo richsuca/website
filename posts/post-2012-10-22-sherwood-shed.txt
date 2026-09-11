@@ -1,7 +1,9 @@
+<!--
 title: Sherwood Shed
 name: sherwood-shed
 date: 2012-10-22 10:28:01
-text:
+-->
+
 <p>Here are some comments on Sherwood 6' X 8' Garden Shed from Home Depot (Price: $699 + Base will cost another $200 or so)</p>
 <p>More details at
 <a href="http://www.homedepot.ca/product/sherwood-6-x-8-garden-shed/934835">http://www.homedepot.ca/product/sherwood-6-x-8-garden-shed/934835</a></p>

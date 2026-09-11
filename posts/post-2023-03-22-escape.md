@@ -1,7 +1,9 @@
+<!--
 title: The Escape
 name: escape
 date: 2023-03-22 14:00:00
-text:
+-->
+
 This is a true story.
 
 My brother shared two photos of a parrot that flew out of the cage. Ashok, the parrot's owner was watching, as Babai (another resident) was trying to make the parrot fly back.

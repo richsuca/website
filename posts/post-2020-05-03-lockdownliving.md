@@ -1,7 +1,9 @@
+<!--
 title: Lockdown Living
 name: lockdown-living
 date: 2020-05-03 23:40:00
-text:
+-->
+
 Some random observations
 
 - Thanks to Zoom meetings, I got to see people for the first time. I have worked with them for years, talked over the phone, chatted, emailed, but only seen outdated profile photos before. 

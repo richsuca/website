@@ -1,7 +1,9 @@
+<!--
 title: Ubuntu 11.04
 name: ubuntu-11-04
 date: 2011-04-30 15:33:27
-text:
+-->
+
 <p>As with previous Ubuntu releases, I downloaded 11.04 releases yesterday to try it out. I followed instruction and created a USB boot disk with 700MB of 'disk' space for session persistence.</p>
 <p>So far, I am very impressed. With every release, Ubuntu is getting closer and closer to being an alternative to Microsoft Windows as a consumer desktop OS. I believe it is already as good as Microsoft Windows for business.</p>
 <p>1) Skype<br />

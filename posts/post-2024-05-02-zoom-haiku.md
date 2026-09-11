@@ -1,7 +1,9 @@
+<!--
 title: Zoom Haiku
 name: zoom-haiku
 date: 2024-05-02 13:32:00
-text:
+-->
+
 <pre>
 please stop the ding-ding
 someone said on a zoom call

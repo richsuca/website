@@ -1,7 +1,9 @@
+<!--
 title: Einstein's riddle
 name: einsteins-riddle
 date: 2019-07-05 23:17:00
-text:
+-->
+
 A friend emailed me [Einstein's riddle](http://udel.edu/~os/riddle.html). He said it took him 25 mins to solve. That gave me a bit of motivation to give it a try. I was at my son's swimming lesson when I read the email and quickly realised that I wasn't going to beat his time. But, as I started solving it with Google Sheets on the iPhone, the idea of using database tables and Sql to generate cartesian product, followed by a process of filtering out untrue data got me intrigued.
 
 It took me well over an hour but it worked and it was fun. *Stop* here and go to the riddle page linked above if you want to give it try.

@@ -1,7 +1,9 @@
-title: Christmas 
+<!--
+title: Christmas
 name: christmas
 date: 2017-12-25 12:01:00
-text:
+-->
+
 Christmas is about celebrating the birth of Jesus Christ. It is a time to get together with friends and family, exchange presents, take time off from work, and refresh before the new year.
 
 It is also a time to look back at the year that past, consider how it was spent, memories made, remember those that have pass.

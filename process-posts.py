@@ -75,24 +75,81 @@ md = markdown.Markdown(extensions=markdown_extensions)
 # get posts
 post_dir = posts_dir
 for post_file in post_dir.iterdir():
+    if post_file.is_dir():
+        continue
     # logging.debug(f'Reading {post_file.name}')
     with open(post_file, encoding='utf-8') as p:
         file_text = p.read()
-        m = title_re.search(file_text)
-        if m:
-            title = m.group(1)
-        m = name_re.search(file_text)
-        if m:
-            name = m.group(1)
-        m = date_re.search(file_text)
-        if m:
-            date_str = m.group(1)
-            date = datetime.strptime(date_str, '%Y-%m-%d %H:%M:%S')
+        stripped = file_text.lstrip()
+        meta_block = None
+        text = None
 
-        text_idx = file_text.find("text:")
-        text = file_text[text_idx + len("text:") + 1:]
+        if stripped.startswith("<!--"):
+            start = file_text.find("<!--")
+            end = file_text.find("-->", start)
+            if end != -1:
+                meta_block = file_text[start + 4:end]
+                text = file_text[end + 3:]
+                # remove leading newlines after comment (mirrors old "text:\n" handling)
+                text = text.lstrip("\r\n")
+            else:
+                logging.warning(f"Unclosed HTML comment in {post_file.name}")
+                continue
+        elif stripped.startswith("---"):
+            # YAML front matter (--- ... ---) for markdown posts
+            fm_match = re.match(r'\s*---\s*\n(.*?)\n---\s*\n(.*)', file_text, re.DOTALL)
+            if fm_match:
+                meta_block = fm_match.group(1)
+                text = fm_match.group(2)
+            else:
+                logging.warning(f"Failed to parse front matter in {post_file.name}")
+                continue
+        else:
+            # legacy format: title:/name:/date:/text:
+            text_idx = file_text.find("text:")
+            if text_idx != -1:
+                meta_block = file_text[:text_idx]
+                text = file_text[text_idx + len("text:"):]
+                if text.startswith("\r\n"):
+                    text = text[2:]
+                elif text.startswith("\n") or text.startswith("\r"):
+                    text = text[1:]
+            else:
+                logging.warning(f"No metadata found in {post_file.name}")
+                continue
+
+        if meta_block is None or text is None:
+            logging.warning(f"Skipping {post_file.name}: no metadata/text")
+            continue
+
+        m = title_re.search(meta_block)
+        if m:
+            title = m.group(1).strip()
+        else:
+            logging.warning(f"No title in {post_file.name}")
+            continue
+        m = name_re.search(meta_block)
+        if m:
+            name = m.group(1).strip()
+        else:
+            logging.warning(f"No name in {post_file.name}")
+            continue
+        m = date_re.search(meta_block)
+        if m:
+            date_str = m.group(1).strip().strip("'\"")
+            try:
+                date = datetime.strptime(date_str, '%Y-%m-%d %H:%M:%S')
+            except ValueError:
+                try:
+                    date = datetime.fromisoformat(date_str)
+                except Exception:
+                    logging.warning(f"Invalid date '{date_str}' in {post_file.name}")
+                    continue
+        else:
+            logging.warning(f"No date in {post_file.name}")
+            continue
         
-        if post_file.name[-3:] == '.md':
+        if post_file.suffix == '.md':
             text = md.convert(text)
             md.reset()
 
@@ -186,8 +243,9 @@ with open(output_dir / 'index.html', encoding='utf-8', mode='w') as pt:
     pt.write(top_template)
 
 # write header to RSS page
+# deterministic lastBuildDate = latest post date (not now) -> reproducible builds, no spurious "new" in readers
+rss_build_date = max((p.date for p in posts), default=datetime.now()).strftime('%a, %d %b %Y %H:%M:%S ') + timezone
 with open(feed_dir / 'rss.xml', encoding='utf-8', mode='w') as ft:
-    rss_build_date = datetime.now().strftime('%a, %d %b %Y %H:%M:%S ') + timezone
     ft.write(Template(rss_top_template).substitute(date=rss_build_date))
 
 processed = 0

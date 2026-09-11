@@ -1,7 +1,9 @@
+<!--
 title: China Trains
 name: china-trains
 date: 2025-07-06 23:59:00
-text:
+-->
+
 We had three high-speed train rides (Beijing–Xi'an–Chongqing–Huaihua) on our recent trip to China in April this year.
 
 As with many aspects of China, I had heard plenty of positive things about the country’s high-speed trains, with their impressive speed being a recurring highlight.

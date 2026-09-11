@@ -1,7 +1,9 @@
+<!--
 title: "The Sex & Cash Theory" by Hugh Macleod
 name: the-sex-cash-theory-by-hugh-macleod
 date: 2004-08-07 11:35:00
-text:
+-->
+
 <a href="http://www.25hoursaday.com/weblog/PermaLink.aspx?guid=7b8dc7cd-033a-4cb8-ba3a-6eabbd6d96d4">Dare Obasanjo aka Carnage4Life - The Sex &amp; Cash Theory</a>
 <br />
 <br />THE SEX &amp; CASH THEORY: "The creative person basically has two kinds of jobs: One is the sexy, creative kind. Second is the kind that pays the bills. Sometimes the task in hand covers both bases, but not often. This tense duality will always play center stage. It will never be transcended." - Hugh Macleod

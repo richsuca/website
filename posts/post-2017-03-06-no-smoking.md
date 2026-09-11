@@ -1,7 +1,9 @@
+<!--
 title: No smoking
 name: no-smoking
 date: 2017-03-06 22:12:00
-text:
+-->
+
 Adele noticed the _No Smoking_ signs at the train stop and said:  
 Daddy! Look! No smoking!
 

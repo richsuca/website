@@ -1,7 +1,9 @@
+<!--
 title: Mark Wiens
 name: mark-wiens
 date: 2021-04-18 19:14:00
-text:
+-->
+
 Mark Wiens Quotes
 
 I have been an on-and-off fan of Mark Wiens’ food videos. Last summer, the wife and I watched every video in the _Round the World Trip for Food_ [playlist][1], where he travelled to nine cities in Asia, Europe, and the US in about a month. He started in Bangkok, then Mumbai, Muscat, Istanbul, Rome, Stockholm, Barcelona, Lisbon, New York City, Hong Kong, and back to Bangkok.

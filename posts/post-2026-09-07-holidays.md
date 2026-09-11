@@ -1,7 +1,9 @@
+<!--
 title: Holidays
 name: holidays
 date: 2026-09-07 23:27:00
-text:
+-->
+
 Matt Damon was asked what his favourite smell was by Stephen Colbert on his show. He said his favourite smell was [coffee and bacon][damon].
 
 He explained that on work days he often skipped breakfast, so the smell of coffee and bacon was a sign that he had slept in and was enjoying a holiday.

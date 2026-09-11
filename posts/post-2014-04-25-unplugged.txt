@@ -1,7 +1,9 @@
+<!--
 title: Unplugged
 name: unplugged
 date: 2014-04-25 22:39:19
-text:
+-->
+
 <p>Dec 22, 2013 (midnight)</p>
 <p>For all day today, we did not have electricity at home due to power outage caused by icy weather conditions. It was a unique experience for us, having long forgotten what it is like not to have electricity and all that it enables.</p>
 <p>Fortunately, we had gas so we could have breakfast and coffee to start the day but soon after that, we headed out to the mall where we expected all things under one roof. Electricity, food, shopping and generally suited for passing hours of our day till, what we hoped for, the evening when power would get restored at home.</p>

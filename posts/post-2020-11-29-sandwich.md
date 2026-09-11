@@ -1,7 +1,9 @@
+<!--
 title: Sandwich
 name: sandwich
 date: 2020-11-29 19:00:00
-text:
+-->
+
 A sandwich is the ultimate food designed for convenience. It doesn’t need any cooking or heating (unless you grill it). It doesn’t need any skill or tool to make. You can eat it on-the-go. There are many recipes, and it tastes great.
 
 A typical sandwich has two slices of bread and _something_ between.
