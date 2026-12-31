@@ -8,13 +8,12 @@ A friend of mine offered to make us a wooden mahjong tile pusher, so he asked fo
 
 I wasn't happy with one of the photos, so I retook it. That gave me four photos of the three sides.
 
-[![Calliper reading for side A](/images/calipers/IMG_2185.jpeg)](/images/calipers/IMG_2185.jpeg)
-
-[![Calliper reading for side B, first photo](/images/calipers/IMG_2184.jpeg)](/images/calipers/IMG_2184.jpeg)
-
-[![Calliper reading for side B, second photo](/images/calipers/IMG_2183.jpeg)](/images/calipers/IMG_2183.jpeg)
-
-[![Calliper reading for side C](/images/calipers/IMG_2182.jpeg)](/images/calipers/IMG_2182.jpeg)
+<p>
+<a href="/images/calipers/IMG_2185.jpeg"><img src="/images/calipers/IMG_2185.jpeg" alt="Calliper reading for side A" width="300"></a>
+<a href="/images/calipers/IMG_2184.jpeg"><img src="/images/calipers/IMG_2184.jpeg" alt="Calliper reading for side B, first photo" width="300"></a>
+<a href="/images/calipers/IMG_2183.jpeg"><img src="/images/calipers/IMG_2183.jpeg" alt="Calliper reading for side B, second photo" width="300"></a>
+<a href="/images/calipers/IMG_2182.jpeg"><img src="/images/calipers/IMG_2182.jpeg" alt="Calliper reading for side C" width="300"></a>
+</p>
 
 Since my calliper measures in inches and I had to provide measurements in millimetres, I took the readings in inches and converted them into millimetres.
 
