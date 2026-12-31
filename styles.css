@@ -185,3 +185,8 @@ img {
   .content { padding: 2rem var(--space-xl); }
   .footer { padding: 0.5rem var(--space-xl); }
 }
+
+/* Space between year groups in Archives */
+.archive-year:not(:first-child) {
+  margin-top: var(--space-lg);
+}
