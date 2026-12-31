@@ -1,5 +1,5 @@
 base_url: https://richardhsu.net
-main_page_posts: 10
+main_page_posts: 3
 rss_posts: 20
 timezone: '-0400'
 markdown_extensions: [footnotes]

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import argparse
+import html
 import logging
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -222,6 +223,11 @@ with open(templates_dir / 'contact-page.txt', encoding='utf-8') as cp:
 with open(templates_dir / 'others-page.txt', encoding='utf-8') as op:
     others_page = op.read()
 
+def page_top(title):
+    """Header template with a page-specific <title>."""
+    title = html.escape(html.unescape(title))
+    return top_template.replace('<title>', f'<title>{title} | ', 1)
+
 year_string = ""
 month_string = ""
 day_string = ""
@@ -236,7 +242,7 @@ feed_dir.mkdir()
 
 # write header to TOC page
 with open(archives_dir / 'index.html', encoding='utf-8', mode='w') as pt:
-    pt.write(top_template)
+    pt.write(page_top('Archives'))
 
 # write header to main page
 with open(output_dir / 'index.html', encoding='utf-8', mode='w') as pt:
@@ -331,7 +337,7 @@ for p in posts:
     post_dir.mkdir(exist_ok=True)
     with open(post_dir / 'index.html',
               encoding='utf-8', mode='w') as pt:
-        pt.write(top_template)
+        pt.write(page_top(p.title))
         pt.write(Template(post_template).substitute(permalink=permalink_rel,
                                                     title=p.title,
                                                     text=p.text,
@@ -361,8 +367,10 @@ for p in posts:
                 date=p_date_string_rss))
 
     p_date_string_short = p.date.strftime('%Y.%m')
-    # add to TOC page
+    # add to TOC page, with a heading for each new year
     with open(archives_dir / 'index.html', encoding='utf-8', mode='a') as pt:
+        if p_year_string != year_string:
+            pt.write(f'<h3 class="archive-year">{p_year_string}</h3>\n')
         pt.write(Template(title_only_template).substitute(
                  permalink=permalink_rel,
                  title=p.title,
@@ -390,7 +398,7 @@ with open(feed_dir / 'rss.xml', encoding='utf-8', mode='a') as pt:
 contact_dir = output_dir_path / 'contact'
 contact_dir.mkdir(exist_ok=True)
 with open(contact_dir / 'index.html', encoding='utf-8', mode='w') as cp:
-    cp.write(top_template)
+    cp.write(page_top('Contact'))
     cp.write(contact_page)
     cp.write(bottom_template)
 
@@ -398,7 +406,7 @@ with open(contact_dir / 'index.html', encoding='utf-8', mode='w') as cp:
 others_dir = output_dir_path / 'others'
 others_dir.mkdir(exist_ok=True)
 with open(others_dir / 'index.html', encoding='utf-8', mode='w') as op:
-    op.write(top_template)
+    op.write(page_top('Others'))
     op.write(others_page)
     op.write(bottom_template)
 

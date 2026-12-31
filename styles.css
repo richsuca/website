@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+
   /* Color Palette */
   --color-text: #333;
   --color-text-muted: #555; /* Darkened for better accessibility */
@@ -7,6 +9,7 @@
   --color-header-bg: #f2f2f2;
   --color-border: #ddd;
   --color-link: #000;
+  --color-heading: #000;
 
   /* Spacing Scale */
   --space-xs: 0.5rem;
@@ -14,6 +17,20 @@
   --space-md: 1.25rem;
   --space-lg: 2rem;
   --space-xl: 3rem;
+}
+
+/* Follows the visitor's device setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #ddd;
+    --color-text-muted: #aaa;
+    --color-bg: #111;
+    --color-container-bg: #1b1b1b;
+    --color-header-bg: #242424;
+    --color-border: #3a3a3a;
+    --color-link: #f2f2f2;
+    --color-heading: #f2f2f2;
+  }
 }
 
 body {
@@ -29,7 +46,7 @@ body {
 h1, h2, h3, h4, h5, h6 {
   margin: 0 0 0.5rem;
   font-weight: 500;
-  line-scale: 1.1;
+  line-height: 1.1;
 }
 
 h1 { font-size: 2.25rem; }
@@ -112,7 +129,7 @@ img {
 }
 
 .header {
-  color: #000;
+  color: var(--color-heading);
   background: var(--color-header-bg);
   padding: var(--space-sm);
 }
@@ -130,6 +147,8 @@ img {
 
 .header-nav {
   margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
   padding: var(--space-sm) 0;
   text-align: center;
 }
@@ -150,7 +169,7 @@ img {
 }
 
 .footer {
-  color: #000;
+  color: var(--color-heading);
   background: var(--color-header-bg);
   padding: 0.5rem var(--space-md);
   text-align: center;
