@@ -416,8 +416,6 @@ shutil.copyfile(icons_dir / 'icon-196.png', favicons_dir / 'icon-196.png')
 
 # Images
 img_dir = output_dir_path / 'images'
-img_dir.mkdir(exist_ok=True)
-for file in (images_dir).glob('*'):
-    shutil.copy(file, img_dir)
+shutil.copytree(images_dir, img_dir, dirs_exist_ok=True)
 
 logging.info('Blog generation complete')
