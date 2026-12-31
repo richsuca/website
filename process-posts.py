@@ -16,6 +16,7 @@ import markdown
 import glob
 import yaml
 from typing import List
+from zoneinfo import ZoneInfo
 
 @dataclass(order=True)
 class Post:
@@ -52,7 +53,7 @@ logging.basicConfig(level=logging_level_num, format='%(levelname)s: %(message)s'
 base_url = config['base_url']
 main_page_posts = config['main_page_posts']
 rss_posts = config['rss_posts']
-timezone = config['timezone']
+timezone = ZoneInfo(config['timezone'])
 markdown_extensions = config['markdown_extensions']
 templates_dir_rel = config['templates_dir']
 posts_dir_rel = config['posts_dir']
@@ -228,6 +229,16 @@ def page_top(title):
     title = html.escape(html.unescape(title))
     return top_template.replace('<title>', f'<title>{title} | ', 1)
 
+def rss_date(date):
+    """RFC 822 date; the UTC offset follows daylight saving time."""
+    if date.tzinfo is None:
+        date = date.replace(tzinfo=timezone)
+    return date.strftime('%a, %d %b %Y %H:%M:%S %z')
+
+def absolute_urls(text):
+    """Turn site-root links into full URLs, for feed readers."""
+    return re.sub(r'\b(src|href)=(["\'])/(?!/)', rf'\1=\2{base_url}/', text)
+
 year_string = ""
 month_string = ""
 day_string = ""
@@ -250,7 +261,7 @@ with open(output_dir / 'index.html', encoding='utf-8', mode='w') as pt:
 
 # write header to RSS page
 # deterministic lastBuildDate = latest post date (not now) -> reproducible builds, no spurious "new" in readers
-rss_build_date = max((p.date for p in posts), default=datetime.now()).strftime('%a, %d %b %Y %H:%M:%S ') + timezone
+rss_build_date = rss_date(max((p.date for p in posts), default=datetime.now()))
 with open(feed_dir / 'rss.xml', encoding='utf-8', mode='w') as ft:
     ft.write(Template(rss_top_template).substitute(date=rss_build_date))
 
@@ -356,14 +367,14 @@ for p in posts:
                                                 date=p_date_string))
             pt.write("<hr />")
 
-    p_date_string_rss = p.date.strftime('%a, %d %b %Y %H:%M:%S ') + timezone
+    p_date_string_rss = rss_date(p.date)
     # RSS page to show 20 recent entries
     if processed < rss_posts:
         with open(feed_dir / 'rss.xml', encoding='utf-8', mode='a') as ft:
             ft.write(Template(rss_post_template).substitute(
                 permalink=base_url + permalink_rel,
                 title=p.title,
-                text=p.text,
+                text=absolute_urls(p.text),
                 date=p_date_string_rss))
 
     p_date_string_short = p.date.strftime('%Y.%m')
@@ -381,6 +392,13 @@ for p in posts:
     month_string = p_month_string
     day_string = p_day_string
     processed += 1
+
+# add footer to the oldest year, month and day pages, which the loop leaves open
+if year_string:
+    for parts in ((year_string,), (year_string, month_string),
+                  (year_string, month_string, day_string)):
+        with open(output_dir.joinpath(*parts, 'index.html'), encoding='utf-8', mode='a') as pt:
+            pt.write(bottom_template)
 
 # add footer to main page
 with open(output_dir_path / 'index.html', encoding='utf-8', mode='a') as pt:

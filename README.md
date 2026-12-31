@@ -1,5 +1,5 @@
 Web page and other files for my personal website at https://richardhsu.net
-This repository is used as a backup, versioning, and sync to my NearlyFreeSpeech.NET hosted website.
+This repository is used as a backup, versioning, and deploys to my website hosted on Render.
 
 ## Blog Generation
 

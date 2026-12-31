@@ -1,7 +1,7 @@
 base_url: https://richardhsu.net
 main_page_posts: 3
 rss_posts: 20
-timezone: '-0400'
+timezone: America/Toronto
 markdown_extensions: [footnotes]
 templates_dir: templates
 posts_dir: posts
